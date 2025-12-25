@@ -1,0 +1,1 @@
+# notion-db-schema-inspector
